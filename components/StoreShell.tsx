@@ -34,7 +34,7 @@ export default function StoreShell() {
        </button>
        <div id="phoneWrap">
         <div id="phone"><div className="body"></div><div className="case" id="pcase"></div>
-         <div id="cam"></div></div>
+         <div id="cam"></div><div id="acc"></div></div>
         <div id="pname"></div><div id="sw" role="radiogroup" aria-label="Color del iPhone"></div>
        </div>
       </main>
@@ -56,6 +56,7 @@ export default function StoreShell() {
         <div id="list"></div>
         <div style={{marginTop:"auto"}}>
          <div className="tot"><span>Total</span><span id="total"></span></div>
+         <button className="btn wa" id="waQuick">Pedir por WhatsApp</button>
          <button className="btn" id="goCheckout">Finalizar compra</button>
          <button className="btn ghost" id="keep">Seguir comprando</button>
         </div>
@@ -64,9 +65,10 @@ export default function StoreShell() {
         <label className="f">Nombre y apellido<input id="fn" autoComplete="name" /></label>
         <label className="f">Teléfono<input id="ft" type="tel" autoComplete="tel" /></label>
         <label className="f">Dirección de entrega<input id="fa" autoComplete="street-address" /></label>
-        <label className="f">Método de envío<select id="fs"><option value="0">Retiro en local · gratis</option><option value="4500">Envío a domicilio · $4.500</option></select></label>
+        <label className="f">Método de envío<select id="fs"></select></label>
+        <p className="note" id="shipNote"></p>
         <div className="tot"><span>Total a pagar</span><span id="ctotal"></span></div>
-        <button className="btn" id="wa">Pedir por WhatsApp</button>
+        <button className="btn wa" id="wa">Enviar pedido por WhatsApp</button>
         <button className="btn ghost" disabled>Pagar con Mercado Pago · próximamente</button>
         <button className="btn ghost" id="back">Volver a la bolsa</button>
         <p className="note">Demo: no se realizan cobros. La integración con Mercado Pago queda preparada para la etapa siguiente.</p>
@@ -83,7 +85,7 @@ export default function StoreShell() {
       <div id="admin" className="modal" hidden><div className="box wide">
        <div className="dh"><h2>Panel de la tienda</h2><button className="x" id="aX" aria-label="Cerrar">×</button></div>
        <p className="note" style={{margin:"0 0 10px"}}>Sesión: <span id="aMail"></span> · <button className="del" id="aOut" style={{margin:0}}>Salir</button></p>
-       <div className="tabs"><button data-tab="prod">Productos</button><button data-tab="cat">Categorías</button><button data-tab="brand">Marca</button></div>
+       <div className="tabs"><button data-tab="prod">Productos</button><button data-tab="cat">Categorías</button><button data-tab="ship">Envíos</button><button data-tab="brand">Marca</button></div>
        <div id="aBody"></div>
        <p className="note">Los cambios se guardan en tu tienda y los ven todos los clientes.</p>
       </div></div>

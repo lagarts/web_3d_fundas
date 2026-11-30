@@ -33,4 +33,5 @@ git push
 ## Etapas
 1. ✅ Tienda idéntica a la demo. WhatsApp: 5493415418559.
 2. ✅ Catálogo, login y panel conectados a Supabase (fotos en Storage). Registrate desde "Ingresar" y creá tu tienda con el nombre "Valentin store" (slug valentin-store).
+2b. ✅ Panel v2: fotos reemplazables, precio, stock, descuento (%), envíos, categorías (Silicona, Diseño, Magnetic/Transp., Accesorios), modelos iPhone 11 a 18 Pro Max y pedido por WhatsApp desde el carrito.
 3. Pedidos en base de datos + Mercado Pago (Checkout Pro) con ruta de servidor y webhook.
