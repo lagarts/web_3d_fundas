@@ -35,3 +35,8 @@ git push
 2. ✅ Catálogo, login y panel conectados a Supabase (fotos en Storage). Registrate desde "Ingresar" y creá tu tienda con el nombre "Valentin store" (slug valentin-store).
 2b. ✅ Panel v2: fotos reemplazables, precio, stock, descuento (%), envíos, categorías (Silicona, Diseño, Magnetic/Transp., Accesorios), modelos iPhone 11 a 18 Pro Max y pedido por WhatsApp desde el carrito.
 3. Pedidos en base de datos + Mercado Pago (Checkout Pro) con ruta de servidor y webhook.
+
+## iPhone de prueba por modelo
+- iPhone 16 y iPhone 17: celular propio (`public/assets/phone/v16`, `v17`) con su paleta de colores.
+- 17 Pro/18 Pro y 17 Pro Max/18 Pro Max: variantes `v2` y `v3` pendientes de foto (usan el celular clásico).
+- Resto de modelos: celular clásico en 5 colores.
