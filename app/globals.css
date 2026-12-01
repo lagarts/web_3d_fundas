@@ -135,3 +135,14 @@ input[type=color]{padding:2px;height:42px}
    v1 = iPhone 16 y 17 · v2 = 17 Pro y 18 Pro · v3 = 17 Pro Max y 18 Pro Max. Si falta, se usa la foto actual.
    Posición de la cámara por variante: #phone[data-v="v1"] #cam{left:..;top:..;width:..;height:..} */
 #acc[data-slot="bottom"]{left:50%;top:auto;bottom:0;width:auto;height:56%;translate:-50% 0}
+
+/* ===== Panel a pantalla completa ===== */
+#admin{padding:0;place-items:stretch;background:#12061a}
+#admin .box.wide{width:100%;max-width:none;height:100%;max-height:none;border:0;border-radius:0;padding:calc(18px + env(safe-area-inset-top,0px)) max(16px,4vw) 48px;background:radial-gradient(ellipse 70% 40% at 50% 0,#3a1a46 0,#1b0c24 70%)}
+#admin .dh,#admin .note,#admin .tabs,#admin #aBody{max-width:1200px;margin-left:auto;margin-right:auto}
+#admin .dh h2{font-size:28px;letter-spacing:-.02em}
+#admin .tabs button{padding:10px 20px;font-size:15px}
+.split{display:grid;grid-template-columns:minmax(320px,480px) 1fr;gap:40px;align-items:start}
+.split>div:first-child{position:sticky;top:0}
+.split .arow{padding:14px 0}.split .arow .case{width:46px}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:8px}.split>div:first-child{position:static}}
